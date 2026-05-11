@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  portfolio:
+    # อย่าลืมเปลี่ยนตรงนี้เป็น Username ใน Docker Hub ของคุณ
+    image: nongtu0982548475/my-portfolio:latest
+    container_name: portfolio-golf
+    ports:
+      - "1161:1160"
+    restart: unless-stopped

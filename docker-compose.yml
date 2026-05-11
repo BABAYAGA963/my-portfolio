@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  portfolio:
+    image: nongtu0982548475/my-portfolio:latest
+    ports:
+      - "1160:1160"
+    restart: always
